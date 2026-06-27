@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:regular,italic,500,500italic,600,600italic,700,700italic");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: white;
+  background-image: url("../images/bg-intro-mobile.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: hsl(0, 100%, 74%);
+  min-height: 100dvh;
+  font-family: "Poppins", sans-serif;
+}
+@media (min-width: 48em) {
+  body {
+    background-image: url("../images/bg-intro-desktop.png");
+  }
+}
+
+main {
+  padding-block: 2rem;
+  min-height: 100dvh;
+}
+main .txts,
+main .sign-up {
+  flex: 1;
+}
+
+.txts {
+  line-height: 1.6;
+}
+.txts .title {
+  font-size: clamp(1.6rem, 4vw, 3.2rem);
+  font-weight: 700;
+}
+.txts .description {
+  font-size: clamp(1.05rem, 3vw, 1.25rem);
+  font-weight: 400;
+}
+
+.sign-up {
+  gap: 2rem;
+}
+.sign-up .try {
+  border: none;
+  outline: none;
+  cursor: none;
+  text-align: center;
+  line-height: 1.5;
+  border-radius: 0.5rem;
+  background-color: hsl(248, 32%, 49%);
+  color: white;
+  box-shadow: 0 0.6rem 0 color-mix(in srgb, hsl(249, 10%, 26%) 20%, transparent);
+}
+.sign-up .try span {
+  font-size: clamp(1.1rem, 3vw, 1.25rem);
+  font-weight: 600;
+}
+
+form {
+  padding: 2rem;
+  gap: 2.5rem;
+  background-color: white;
+  border-radius: 1rem;
+}
+form .field {
+  height: 4rem;
+}
+form .field input {
+  border: 1px solid hsl(246, 25%, 77%);
+}
+form .field input::placeholder {
+  color: hsl(249, 10%, 26%);
+  font-size: 1rem;
+  font-weight: 600;
+}
+form .field .email-error::placeholder {
+  color: hsl(0, 100%, 74%);
+}
+form .field .error-msg {
+  display: none;
+  color: hsl(0, 100%, 74%);
+  bottom: -2.5rem;
+  right: 0;
+  font-style: italic;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+form .field img {
+  display: none;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 2rem;
+  width: 2rem;
+  aspect-ratio: 1/1;
+}
+form .my-button {
+  color: white;
+  background-color: hsl(154, 59%, 51%);
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  font-font-weight: 500;
+  box-shadow: 0 0.3rem 0.25rem color-mix(in srgb, hsl(154, 59%, 51%) 30%, transparent);
+  transition: all 0.3s ease-in-out;
+}
+form .my-button:hover {
+  opacity: 0.75;
+}
+form input,
+form .my-button {
+  border: none;
+  outline: none;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+}
+form .terms {
+  width: 90%;
+  color: hsl(246, 25%, 77%);
+  line-height: 1.6;
+  font-size: clamp(0.7rem, 2vw, 0.9rem);
+  font-width: 500;
+}
+form .terms a {
+  color: hsl(0, 100%, 74%);
+  font-weight: 700;
+}/*# sourceMappingURL=style.css.map */

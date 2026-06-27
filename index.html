@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="sign-up form Frontend Mentor" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Intro component with sign up form</title>
+    <link rel="stylesheet" href="assets/library/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <main
+      class="container-lg container-fluid d-flex justify-content-center align-items-center gap-5 flex-column flex-lg-row"
+    >
+      <div class="txts d-flex flex-column gap-3 text-center text-lg-start">
+        <h1 class="title">Learn to code by watching others</h1>
+        <p class="description">
+          See how experienced developers solve problems in real-time. Watching
+          scripted tutorials is great, but understanding how developers think is
+          invaluable.
+        </p>
+      </div>
+      <div class="sign-up d-flex flex-column">
+        <div class="try py-3 px-5">
+          <span>Try it free 7 days</span> then $20/mo. thereafter
+        </div>
+        <form
+          id="form"
+          class="form d-flex flex-column"
+          action="#"
+          method="post"
+        >
+          <div class="field position-relative">
+            <input
+              class="w-100 h100 position-absolute"
+              type="text"
+              placeholder="First Name"
+            />
+            <p class="error-msg position-absolute position-absolute">First Name cannot be empty</p>
+            <img
+              class="error-img position-absolute"
+              src="assets/images/icon-error.svg"
+              alt="icon error"
+            />
+          </div>
+          <div class="field position-relative">
+            <input
+              class="w-100 h100 position-absolute"
+              type="text"
+              placeholder="Last Name"
+            />
+            <p class="error-msg position-absolute position-absolute">Last Name cannot be empty</p>
+            <img
+              class="error-img position-absolute"
+              src="assets/images/icon-error.svg"
+              alt="icon error"
+            />
+          </div>
+          <div class="field position-relative">
+            <input
+              class="w-100 h100 position-absolute"
+              type="text"
+              placeholder="Email Address"
+            />
+            <p class="error-msg position-absolute position-absolute">Look like this is not an email</p>
+            <img
+              class="error-img position-absolute"
+              src="assets/images/icon-error.svg"
+              alt="icon error"
+            />
+          </div>
+          <div class="field position-relative">
+            <input
+              class="w-100 h100 position-absolute"
+              type="password"
+              placeholder="Password"
+            />
+            <p class="error-msg position-absolute position-absolute">Password cannot be empty</p>
+            <img
+              class="error-img position-absolute"
+              src="assets/images/icon-error.svg"
+              alt="icon error"
+            />
+          </div>
+          <button class="my-button text-uppercase" type="submit">Claim your free trial</button>
+          <p class="terms text-center my-0 mx-auto">
+            By clicking the button, you are agreeing to our
+            <a class="text-decoration-none" href="#">Terms and Services</a>
+          </p>
+        </form>
+      </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="assets/library/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
